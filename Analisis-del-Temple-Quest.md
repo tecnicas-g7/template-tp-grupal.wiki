@@ -11,7 +11,7 @@ Items:
 
 4. Mono durmiendo: 
 
-Palanca: 
+Palanca: Para salir del cuarto se agrega una leaveCondition al cuarto de RoomWithItemsCondition donde se chequeará si se encuentra el mono en el cuarto. 
 
 Al cruzar a la siguiente habitación, la puerta se cierra por lo que el primer cuarto tendrá una puerta de la clase Door para ir a la siguiente habitación, pero la siguiente habitación no tendrá una puerta para volver. 
 
