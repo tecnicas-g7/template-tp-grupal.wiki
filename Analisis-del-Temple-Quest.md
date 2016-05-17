@@ -9,16 +9,16 @@ Items:
 
 3. Frutos de su antídoto natural: De la clase Item con las acciones Pick y Drink.
 
-4. Mono durmiendo: Seria de la clase player, agregando en Status "sleep". 
+4. Mono durmiendo: Sera de la clase Item, el Jugador debera poseerlo para al momento de realizar la accion "pick lever".
 
 5. Esqueletos:  Serán de la clase Item con las acciones Pick y Drop.
 
-Palanca: Para salir del cuarto se agrega una leaveCondition al cuarto de RoomWithItemsCondition donde se chequeará si se encuentra el mono en el cuarto. 
+Palanca: Para salir del cuarto se agrega una leaveCondition al cuarto de RoomWithItemsCondition donde se chequeará si se encuentra el mono en los items del jugador.
 
 Al cruzar a la siguiente habitación, la puerta se cierra por lo que el primer cuarto tendrá una puerta de la clase Door para ir a la siguiente habitación, pero la siguiente habitación no tendrá una puerta para volver. 
 
 Problemas: 
-No contemplamos la capacidad de "imitar acciones" por parte de otro jugador "Mono".
+No contemplamos que un player del tipo autonomo interactue con objetos.
 
 ### Segunda habitación
 
@@ -31,7 +31,7 @@ Debemos modificar la clase HanoiTower para contemplar los tres pilares que empie
 3 pilares vacíos se agregaran a la segunda habitación.
 
 Problemas:
-No contemplamos el robo de items por parte del un player autonomo "mono".
+No contemplamos que un player del tipo autonomo interactue con objetos.
 
 ### Tercera habitación
 
