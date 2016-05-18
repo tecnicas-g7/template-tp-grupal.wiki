@@ -36,3 +36,4 @@ Se generaron nuevas clases para tal fin: Location, Linker.
 Mejoras aplicadas en base a issues resueltos y segunda etapa 
 
 ## Patrones Utilizados
+Composite : Se utiliza para la generacion de contenedores en el modelo.
