@@ -20,10 +20,6 @@ Con el comando: Connect ip:port inicia la comunicación al Servidor el cual ejec
 * Games : 
 Los juegos son clases separadas, las mismas utilizan las clases del modelo : Room, Door, Container, item.
 
-
-* Engine : 
-
-
 ### Problemas
 El modelo no es lo suficientemente abstracto dado que uno de los problemas mas grandes fue separar los juegos y combinarlos con otros.
 Uno de los cambios planteados para la segunda entrega fue generalizar las clases particulares: Room, Door.
@@ -31,6 +27,9 @@ Se generaron nuevas clases para tal fin: Location, Linker.
 
 ## Modelo Final
 <Diagrama Final>
+
+* Engine : 
+
 
 ### Mejoras 
 Mejoras aplicadas en base a issues resueltos y segunda etapa 
