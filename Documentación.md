@@ -7,8 +7,6 @@
 ## Modelo Inicial
 Entrega 1
 
-<Diagrama>
-
 * Server : 
 Procesa los comandos enviados por el cliente.
 Dentro de la clase Server generara un thread por cada juego seleccionado.
@@ -24,6 +22,10 @@ Los juegos son clases separadas, las mismas utilizan las clases del modelo : Roo
 El modelo no es lo suficientemente abstracto dado que uno de los problemas mas grandes fue separar los juegos y combinarlos con otros.
 Uno de los cambios planteados para la segunda entrega fue generalizar las clases particulares: Room, Door.
 Se generaron nuevas clases para tal fin: Location, Linker.
+
+Diagrama Juego
+
+![game](https://cloud.githubusercontent.com/assets/17775593/15378380/4a12d6ac-1d39-11e6-8642-03cfe323e76c.jpg)
 
 ## Modelo Final
 <Diagrama Final>
