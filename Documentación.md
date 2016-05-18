@@ -1,14 +1,38 @@
 # Informe GRUPO 7 
 
-* [Mejoras](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Documentaci%C3%B3n#mejoras)
-* [Modelo](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Documentaci%C3%B3n#modelo)
+* [Modelo Inicial](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Documentaci%C3%B3n#modelo)
+* [Modelo Final](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Documentaci%C3%B3n#modelofinal)
+* [Patrones](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Documentaci%C3%B3n#patrones)
 
-## Mejoras
-Mejoras aplicadas en base a issues resueltos
+## Modelo Inicial
+Entrega 1
 
-### Actions
+<Diagrama>
 
-### Model
+* Server : 
+Procesa los comandos enviados por el cliente.
+Dentro de la clase Server generara un thread por cada juego seleccionado.
+El server espera comandos indicados : Help/Connect ip:port/exit.
 
-## Modelo
-Nuevo Modelo
+* Client : 
+Con el comando: Connect ip:port inicia la comunicación al Servidor el cual ejecutara el juego seleccionado.
+
+* Games : 
+Los juegos son clases separadas, las mismas utilizan las clases del modelo : Room, Door, Container, item.
+
+
+* Engine : 
+
+
+### Problemas
+El modelo no es lo suficientemente abstracto dado que uno de los problemas mas grandes fue separar los juegos y combinarlos con otros.
+Uno de los cambios planteados para la segunda entrega fue generalizar las clases particulares: Room, Door.
+Se generaron nuevas clases para tal fin: Location, Linker.
+
+## Modelo Final
+<Diagrama Final>
+
+### Mejoras 
+Mejoras aplicadas en base a issues resueltos y segunda etapa 
+
+## Patrones Utilizados
