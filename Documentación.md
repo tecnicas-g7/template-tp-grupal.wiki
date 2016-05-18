@@ -36,4 +36,4 @@ Se generaron nuevas clases para tal fin: Location, Linker.
 Mejoras aplicadas en base a issues resueltos y segunda etapa 
 
 ## Patrones Utilizados
-Composite : Se utiliza para la generacion de contenedores en el modelo.
+Composite : Se utiliza para la generación de contenedores en el modelo. Los contenedores pueden ser cajas, baúles o armarios. En una caja puede haber solamente un ítem, mientras que los baúles o armarios pueden contener varios ítems o cajas.
