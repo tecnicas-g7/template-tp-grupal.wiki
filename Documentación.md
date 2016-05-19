@@ -22,18 +22,23 @@ Con el comando: Connect ip:port inicia la comunicación al Servidor el cual ejec
 ![game](https://cloud.githubusercontent.com/assets/17775593/15378380/4a12d6ac-1d39-11e6-8642-03cfe323e76c.jpg)
 
 ### Problemas
-El modelo no es lo suficientemente abstracto dado que uno de los problemas mas grandes fue separar los juegos y combinarlos con otros.
+El modelo no es lo suficientemente abstracto dado que uno de los problemas mas grandes fue separar los juegos y combinarlos con otros, por esta razon debemos tomar otro rumbo con las acciones definidas : sacamos pick, que incluía al player como destino implícito, y lo pasariasmo a move, que tendría el origen y el destino.
 Uno de los cambios planteados para la segunda entrega fue generalizar las clases particulares: Room, Door.
 Se generaron nuevas clases para tal fin: Location, Linker.
+
 
 ## Modelo Final
 <Diagrama Final>
 
-* Engine : 
+* Jar: Se generan 7 apartados por Juego definido en la primera entrega que implementan Gamebuilder.
+
+* Message : Archivo de mensajes "message.properties", esto permite indicar mensajes personalizados.
+
+* Engine: Core posee las clases que componen a los juegos, cada módulo posee un main correspondiente.
 
 
 ### Mejoras 
-Mejoras aplicadas en base a issues resueltos y segunda etapa 
+Action : pasar a ser una clase abstracta, y no interface como estaba planteado inicialmente.
 
 ## Patrones Utilizados
 Composite : Se utiliza para la generación de contenedores en el modelo. Los contenedores pueden ser cajas, baúles o armarios. En una caja puede haber solamente un ítem, mientras que los baúles o armarios pueden contener varios ítems o cajas.
