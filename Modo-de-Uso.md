@@ -2,7 +2,7 @@
 ## Client
 Ejecución de Cliente, por comando:
 
-`> connect 127.0.0.1:[Puerto]  "Conexion al puerto en donde esta cargado el juego`
+`> connect [IP]:[Puerto]  "Conexion al puerto en donde esta cargado el juego`
 
 Comando de salida:
 
@@ -15,3 +15,5 @@ El motor levanta genera un listado de posibles juegos instanciados y los asigna 
 `> load game [Game]`
 
 `> [Game] loaded and listening on port [Puerto]`
+
+Los comandos son interpretados por el engine, la clase Controller interpreta los mensajes recibidos hasta que las condiciones de WIN / LOSE se cumplan.
