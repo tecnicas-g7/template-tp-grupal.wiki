@@ -30,7 +30,8 @@ Se generaron nuevas clases para tal fin: Location, Linker.
 ## Modelo Final
 <Diagrama Final>
 
-* Jar: Se generan 7 apartados por Juego definido en la primera entrega que implementan Gamebuilder.
+* Jar: MultiProject , submodulos/apartados por Juego (definido en la primera entrega) que implementan Gamebuilder. Cada juego debera contar con una carpeta SRC con el codigo propiamente dicho y un main.java. 
+Los jars se generan atravez del gradle build creandose en la carpeta Build.
 
 * Message : Archivo de mensajes "message.properties", esto permite indicar mensajes personalizados.
 
@@ -40,5 +41,5 @@ Se generaron nuevas clases para tal fin: Location, Linker.
 ### Mejoras 
 Action : pasar a ser una clase abstracta, y no interface como estaba planteado inicialmente.
 
-## Patrones Utilizados
+## Patrones
 Composite : Se utiliza para la generación de contenedores en el modelo. Los contenedores pueden ser cajas, baúles o armarios. En una caja puede haber solamente un ítem, mientras que los baúles o armarios pueden contener varios ítems o cajas.
