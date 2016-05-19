@@ -7,6 +7,8 @@
 ## Modelo Inicial
 Entrega 1
 
+![inicio](https://cloud.githubusercontent.com/assets/17775593/15378621/7ad9a624-1d3b-11e6-997d-357c410a468d.jpg)
+
 * Server : 
 Procesa los comandos enviados por el cliente.
 Dentro de la clase Server generara un thread por cada juego seleccionado.
@@ -15,17 +17,14 @@ El server espera comandos indicados : Help/Connect ip:port/exit.
 * Client : 
 Con el comando: Connect ip:port inicia la comunicación al Servidor el cual ejecutara el juego seleccionado.
 
-* Games : 
-Los juegos son clases separadas, las mismas utilizan las clases del modelo : Room, Door, Container, item.
+* Game Server : Los juegos son clases separadas, las mismas utilizan las clases del modelo : Room, Door, Container, item.
+
+![game](https://cloud.githubusercontent.com/assets/17775593/15378380/4a12d6ac-1d39-11e6-8642-03cfe323e76c.jpg)
 
 ### Problemas
 El modelo no es lo suficientemente abstracto dado que uno de los problemas mas grandes fue separar los juegos y combinarlos con otros.
 Uno de los cambios planteados para la segunda entrega fue generalizar las clases particulares: Room, Door.
 Se generaron nuevas clases para tal fin: Location, Linker.
-
-Diagrama Juego
-
-![game](https://cloud.githubusercontent.com/assets/17775593/15378380/4a12d6ac-1d39-11e6-8642-03cfe323e76c.jpg)
 
 ## Modelo Final
 <Diagrama Final>
