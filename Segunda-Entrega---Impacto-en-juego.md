@@ -3,7 +3,7 @@
 
 Para modelar el paso del tiempo optamos por agregar en el Controller , al interpretar los comandos la actualizacion del Time. 
 
-Se implementaría, mediante el patrón Observer, el Observable Time. y un Observer Librarian. Esto dejaria el modelo abierto para futuras implementaciones relacionadas al tiempo.
+Se implementaría, mediante el patrón Observer, el Subject Time. y un Observer Librarian. Esto dejaria el modelo abierto para futuras implementaciones relacionadas al tiempo.
 
 El Observer del tiempo seria Librarian, que al actualizarse cambia el estado del Librarian por “Con Resaca”
 
