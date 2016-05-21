@@ -22,7 +22,7 @@ Con el comando: Connect ip:port inicia la comunicación al Servidor el cual ejec
 ![game](https://cloud.githubusercontent.com/assets/17775593/15378380/4a12d6ac-1d39-11e6-8642-03cfe323e76c.jpg)
 
 ### Problemas
-El modelo no es lo suficientemente abstracto dado que uno de los problemas mas grandes fue separar los juegos y combinarlos con otros, por esta razon debemos tomar otro rumbo con las acciones definidas: sacamos pick, que incluía al player como destino implícito, y lo pasariamos a move, que tendría el origen y el destino.
+El modelo no es lo suficientemente abstracto dado que uno de los problemas mas grandes fue separar los juegos y combinarlos con otros, por esta razón debemos tomar otro rumbo con las acciones definidas: sacamos pick, que incluía al player como destino implícito, y lo pasaríamos a move, que tendría el origen y el destino.
 Uno de los cambios planteados para la segunda entrega fue generalizar las clases particulares: Room, Door.
 Se generaron nuevas clases para tal fin: Location, Linker.
 
