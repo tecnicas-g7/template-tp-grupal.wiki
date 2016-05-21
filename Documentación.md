@@ -43,3 +43,17 @@ Action: pasar a ser una clase abstracta, y no interface como estaba planteado in
 
 ## Patrones
 Composite: Se utiliza para la generación de contenedores en el modelo. Los contenedores pueden ser cajas, baúles o armarios. En una caja puede haber solamente un ítem, mientras que los baúles o armarios pueden contener varios ítems o cajas.
+
+## Modelo Entrega 2
+
+###Juego
+
+![juego](https://cloud.githubusercontent.com/assets/4104106/15446219/c1583ac0-1eee-11e6-819b-6da4565a37fb.PNG)
+
+###Items
+
+![items](https://cloud.githubusercontent.com/assets/4104106/15446227/e85857d6-1eee-11e6-9fa8-97e76c4e6772.PNG)
+
+###Acciones
+
+![acciones](https://cloud.githubusercontent.com/assets/4104106/15446177/af9dc26a-1eed-11e6-9740-1f1dfc755a29.PNG)
