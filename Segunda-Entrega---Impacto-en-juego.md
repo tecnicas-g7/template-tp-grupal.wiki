@@ -1,6 +1,5 @@
 ## Segunda Entrega - Impacto en juego
-* Nos gustaría que se pudiera modelar el paso del tiempo, para que luego de un tiempo determinado, el bibliotecario, si es que tomo licor, se despierte y a menos que estemos en el sótano, nos encuentra y
-perdemos el juego.
+* **Nos gustaría que se pudiera modelar el paso del tiempo, para que luego de un tiempo determinado, el bibliotecario, si es que tomo licor, se despierte y a menos que estemos en el sótano, nos encuentra y perdemos el juego.**
 
 Para modelar el paso del tiempo optamos por agregar en el Controller , al interpretar los comandos la actualizacion del Time. 
 
@@ -25,7 +24,7 @@ Clases: Time Librarian PlayerSameRoomCondition NoitInRoomCondition
 Interfaces: Observer y Subject
 modificar: Controller 
 
-*  Nos gustaría que se pudiera dar movimiento random entre habitaciones a otros objetos en el juego, por ejemplo que el bibliotecario pueda salir a buscarnos, pasando de habitación en habitación cada tanto tiempo
+* **Nos gustaría que se pudiera dar movimiento random entre habitaciones a otros objetos en el juego, por ejemplo que el bibliotecario pueda salir a buscarnos, pasando de habitación en habitación cada tanto tiempo**
 
 Para poder agregar movimento al Librarian reutilizaria las clases comentadas en el punto anterior. 
 Adicionalmente agregagamos una clase Movement la cual se asocia a un Player(Librarian) y Locations en las que se puede mover el Player. 
