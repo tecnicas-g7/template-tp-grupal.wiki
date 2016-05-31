@@ -1,1 +1,3 @@
-Welcome to the template-tp-grupal wiki!
+## Grupo 7
+
+Documentación de TP
