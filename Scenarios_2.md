@@ -1,21 +1,30 @@
-Objetivo: Para su representación se puede usar un diagrama de casos de uso acompañado de descripciones textuales de los escenarios. Las otras vistas deben permitir comprender la manera en que los escenarios de casos de uso son soportados por la arquitectura.
-
 # Modo de Uso
-## Client
-Ejecución de Cliente, por comando:
 
-`> connect [IP]:[Puerto]  "Conexion al puerto en donde esta cargado el juego`
+## Actor Client
+**Connect Game**: Conexión al puerto en donde esta cargado el juego
 
-Comando de salida:
+`> connect [IP]:[Puerto]  "`
+
+**Help Game**: Solicita información sobre el juego indicado
+
+**Play**: A través de los comando el cliente interactua con el juego, los mensajes son capturados por el servidor y enviados a Game.
+
+**Exit**: Comando de salida/nacionalización de juego.
 
 `> exit [Game]`
 
-## Server
+## Actor Server
 Se ejecuta la clase Server, generamos un thread por juego cargado.
-El motor levanta genera un listado de posibles juegos instanciados y los asigna aun thread diferente:
+
+**Run Server**: Se inicia el Servidor
+
+**Load Games**: Se cargan todos los juegos en puertos diferentes
 
 `> load game [Game]`
 
 `> [Game] loaded and listening on port [Puerto]`
 
-Los comandos son interpretados por el engine, la clase Controller interpreta los mensajes recibidos hasta que las condiciones de WIN / LOSE se cumplan.
+**Stop Server**: Finalizacion del servidor
+
+
+![](https://github.com/tecnicas-g7/template-tp-grupal/blob/master/4_mas_1_sc1.jpg)
