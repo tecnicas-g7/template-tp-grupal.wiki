@@ -11,5 +11,5 @@ Analisis Entrega2
 * [Logical view](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Logical-view)
 * [Development view](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Development-view)
 * [Process view](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Process-view)
-* [Physical view](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Physical-view_2)
+* [Physical view](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Physical-view)
 * [Scenarios](https://github.com/tecnicas-g7/template-tp-grupal/wiki/Scenarios_2)
