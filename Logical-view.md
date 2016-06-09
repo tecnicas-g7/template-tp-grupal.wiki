@@ -36,10 +36,6 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 ![class type](https://cloud.githubusercontent.com/assets/4104106/15806458/2c6002c6-2b1a-11e6-93d1-e0de04188464.PNG)
 
-**Class Types:**
-
-![class types](https://cloud.githubusercontent.com/assets/4104106/15806468/607815da-2b1a-11e6-8503-b510cbbd22e7.PNG)
-
 **Class Utils:**
 
 ![class utils](https://cloud.githubusercontent.com/assets/4104106/15806473/804a6e30-2b1a-11e6-827e-10c0d6e301ea.PNG)
