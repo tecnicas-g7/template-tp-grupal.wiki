@@ -1,8 +1,5 @@
 Modela elementos que soportan la funcionalidad que el sistema provee al usuario final de un punto de vista estático o dinámico mediante diagramas tales como clases, paquetes y secuencia.
 
-
-**FALTA ACTUALIZAR CON LO ÚLTIMO!**
-
 **Interface Game Driver:**
 
 ![interface gamedriver](https://cloud.githubusercontent.com/assets/4104106/15806411/212be2ae-2b19-11e6-9a35-4201be8a529e.PNG)
@@ -13,19 +10,23 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Class Game:**
 
-![class game](https://cloud.githubusercontent.com/assets/4104106/15806437/abd0336a-2b19-11e6-9496-df2ccca3bc4e.PNG)
+![classgame](https://cloud.githubusercontent.com/assets/4104106/15916233/ce2374d6-2dc6-11e6-84f1-884d5d3bb4fd.PNG)
 
 **Class Actions:**
 
-![class actions](https://cloud.githubusercontent.com/assets/4104106/15806440/c82df86c-2b19-11e6-9a0f-3abc939ae35b.PNG)
+![classactions](https://cloud.githubusercontent.com/assets/4104106/15916338/2e2c50c2-2dc8-11e6-8aba-34db51e06f09.PNG)
 
 **Interface Conditions:**
 
-![interface conditions](https://cloud.githubusercontent.com/assets/4104106/15806449/e756e50a-2b19-11e6-9bdf-c65f2cdc76fc.PNG)
+![interfaceconditions](https://cloud.githubusercontent.com/assets/4104106/15916414/2fe3b06c-2dc9-11e6-83e3-dddddb9a8e3c.PNG)
 
 **Class Items:**
 
-![class items](https://cloud.githubusercontent.com/assets/4104106/15806454/0341bb8c-2b1a-11e6-8f37-c36b49215840.PNG)
+![classitems](https://cloud.githubusercontent.com/assets/4104106/15916496/f47c560e-2dc9-11e6-94ae-db6d985b9e81.PNG)
+
+**Interface States:**
+
+![interfacestates](https://cloud.githubusercontent.com/assets/4104106/15916567/7aebd08e-2dca-11e6-9648-f6fecdf70238.PNG)
 
 **Class Type:**
 
