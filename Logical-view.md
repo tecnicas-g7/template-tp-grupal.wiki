@@ -2,7 +2,7 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Interface Game Driver:**
 
-![interface gamedriver](https://cloud.githubusercontent.com/assets/4104106/15806411/212be2ae-2b19-11e6-9a35-4201be8a529e.PNG)
+![interfacegamedriver](https://cloud.githubusercontent.com/assets/4104106/15916805/b0c0168c-2dcc-11e6-816d-68083ebcbe00.PNG)
 
 **Class Exception:**
 
@@ -28,6 +28,10 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 ![interfacestates](https://cloud.githubusercontent.com/assets/4104106/15916567/7aebd08e-2dca-11e6-9648-f6fecdf70238.PNG)
 
+**Class Tasks:**
+
+![classtasks](https://cloud.githubusercontent.com/assets/4104106/15916590/cea166b2-2dca-11e6-844b-165ca8669b94.PNG)
+
 **Class Type:**
 
 ![class type](https://cloud.githubusercontent.com/assets/4104106/15806458/2c6002c6-2b1a-11e6-93d1-e0de04188464.PNG)
@@ -42,12 +46,12 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Class Model:**
 
-![class model](https://cloud.githubusercontent.com/assets/4104106/15806477/98959082-2b1a-11e6-95df-498fa891e39b.PNG)
+![classmodel](https://cloud.githubusercontent.com/assets/4104106/15916641/512c0678-2dcb-11e6-9c95-3d49d5b454f5.PNG)
 
 **Class Net:**
 
-![class net](https://cloud.githubusercontent.com/assets/4104106/15806495/bb52bd20-2b1a-11e6-8f91-21949c73b222.PNG)
+![classnet](https://cloud.githubusercontent.com/assets/4104106/15916850/477e3e64-2dcd-11e6-8c69-ebbe7e95e4da.PNG)
 
 **Class Server:**
 
-![class server](https://cloud.githubusercontent.com/assets/4104106/15806512/d1b770c4-2b1a-11e6-8a5f-923d32fb6660.PNG)
+![classserver](https://cloud.githubusercontent.com/assets/4104106/15916750/378ba484-2dcc-11e6-9629-bdc14afa9ca2.PNG)
