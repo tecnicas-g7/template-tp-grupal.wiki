@@ -22,7 +22,7 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Class Items:**
 
-![classitems](https://cloud.githubusercontent.com/assets/4104106/15916496/f47c560e-2dc9-11e6-94ae-db6d985b9e81.PNG)
+![items](https://cloud.githubusercontent.com/assets/4104106/16103797/0a157a30-3352-11e6-8f0a-bd37eabafdca.PNG)
 
 **Interface States:**
 
