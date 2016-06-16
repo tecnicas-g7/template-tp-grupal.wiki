@@ -14,7 +14,7 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Class Actions:**
 
-![classactions](https://cloud.githubusercontent.com/assets/4104106/15916338/2e2c50c2-2dc8-11e6-8aba-34db51e06f09.PNG)
+![actions](https://cloud.githubusercontent.com/assets/4104106/16103620/5c9eada0-3350-11e6-8c35-a5dbd884dfe8.PNG)
 
 **Interface Conditions:**
 
