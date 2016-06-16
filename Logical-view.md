@@ -10,7 +10,7 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Class Game:**
 
-![classgame](https://cloud.githubusercontent.com/assets/4104106/15916233/ce2374d6-2dc6-11e6-84f1-884d5d3bb4fd.PNG)
+![game](https://cloud.githubusercontent.com/assets/4104106/16103458/44b5d4ee-334f-11e6-85ab-11f7cc03637b.PNG)
 
 **Class Actions:**
 
