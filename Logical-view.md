@@ -42,7 +42,7 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Class Model:**
 
-![classmodel](https://cloud.githubusercontent.com/assets/4104106/15916641/512c0678-2dcb-11e6-9c95-3d49d5b454f5.PNG)
+![model](https://cloud.githubusercontent.com/assets/4104106/16103956/67c9edfe-3353-11e6-869b-d18c8ffdc345.PNG)
 
 **Class Net:**
 
