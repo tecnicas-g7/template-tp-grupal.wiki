@@ -2,7 +2,7 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Interface Game Driver:**
 
-![interfacegamedriver](https://cloud.githubusercontent.com/assets/4104106/15916805/b0c0168c-2dcc-11e6-816d-68083ebcbe00.PNG)
+![gamedriver](https://cloud.githubusercontent.com/assets/4104106/16104058/359a66e6-3354-11e6-98e3-ac1a9ebb5f68.PNG)
 
 **Class Exception:**
 
