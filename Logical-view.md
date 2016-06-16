@@ -26,7 +26,7 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Interface States:**
 
-![interfacestates](https://cloud.githubusercontent.com/assets/4104106/15916567/7aebd08e-2dca-11e6-9648-f6fecdf70238.PNG)
+![states](https://cloud.githubusercontent.com/assets/4104106/16103833/5a457140-3352-11e6-8521-d9aa851d453d.PNG)
 
 **Class Tasks:**
 
