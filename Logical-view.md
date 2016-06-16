@@ -30,7 +30,7 @@ Modela elementos que soportan la funcionalidad que el sistema provee al usuario 
 
 **Class Tasks:**
 
-![classtasks](https://cloud.githubusercontent.com/assets/4104106/15916590/cea166b2-2dca-11e6-844b-165ca8669b94.PNG)
+![tasks](https://cloud.githubusercontent.com/assets/4104106/16103877/c0e4010a-3352-11e6-9fd4-449f5471b5e4.PNG)
 
 **Class Type:**
 
