@@ -2,11 +2,19 @@ Modela la organización estática del software en su ambiente de desarrollo, tí
 
 **Contenido de Paquetes y Sub Paquetes**
 
-![el contenido de paquetes zoom](https://cloud.githubusercontent.com/assets/4104106/15908266/342173e4-2d97-11e6-9259-653a5445c452.png)
+![contenido de paquetes y subpaquetes](https://cloud.githubusercontent.com/assets/4104106/16131961/60d599c8-33e7-11e6-878b-73b587762f5c.png)
+
+**Contenido de Driver**
+
+![contenido de driver](https://cloud.githubusercontent.com/assets/4104106/16131856/e7f57e24-33e6-11e6-91fa-dd944f42ba77.png)
 
 **Contenido de Server**
 
-![contenidoserver](https://cloud.githubusercontent.com/assets/4104106/15908312/70693256-2d97-11e6-93ad-6ba337878745.PNG)
+![contenido de server](https://cloud.githubusercontent.com/assets/4104106/16131920/4116bea0-33e7-11e6-8458-b430fe412fac.png)
+
+**Contenido de Net**
+
+![contenido de net](https://cloud.githubusercontent.com/assets/4104106/16131905/24d79976-33e7-11e6-99c8-b851f5b3844f.png)
 
 **Contenido de Game**
 
@@ -16,10 +24,14 @@ Modela la organización estática del software en su ambiente de desarrollo, tí
 
 ![contenidoitems](https://cloud.githubusercontent.com/assets/4104106/15908353/a3a87d66-2d97-11e6-9184-f3f0d4ca585a.PNG)
 
+**Contenido de Type**
+
+![contenido de type](https://cloud.githubusercontent.com/assets/4104106/16131931/4ca83d0c-33e7-11e6-87da-5049357656fc.png)
+
 **Contenido de Condiciones**
 
-![contenidocondiciones](https://cloud.githubusercontent.com/assets/4104106/15908368/bb1d0cfa-2d97-11e6-970e-191bf2ac0d7d.PNG)
+![contenido de conditions](https://cloud.githubusercontent.com/assets/4104106/16131843/d920a8ce-33e6-11e6-92b5-1205dbb1340d.png)
 
 **Contenido de Acciones**
 
-![contenidoacciones](https://cloud.githubusercontent.com/assets/4104106/15908389/d41de59e-2d97-11e6-837d-373d37dca2ef.PNG)
+![contenido de actions](https://cloud.githubusercontent.com/assets/4104106/16131837/c841fda0-33e6-11e6-8954-714ac087c54e.png)
